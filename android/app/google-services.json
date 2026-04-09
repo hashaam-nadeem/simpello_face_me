@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "474920012184",
+    "project_id": "faceme-50d85",
+    "storage_bucket": "faceme-50d85.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474920012184:android:3550e7de80ed414f1d43ed",
+        "android_client_info": {
+          "package_name": "com.example.face_me"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "474920012184-jpdlbtfj7hnsasse16vvljif96t28uc3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.face_me",
+            "certificate_hash": "52a0ee886ccf0052fd07dc0305e07b9179c9edb8"
+          }
+        },
+        {
+          "client_id": "474920012184-23sbdkntfvkd1gib67qje9mqi8d5hqc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMClxKmnDJuXnGjBISjOxQEvUTSNWooe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "474920012184-23sbdkntfvkd1gib67qje9mqi8d5hqc9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474920012184:android:9d97c7ec653b92421d43ed",
+        "android_client_info": {
+          "package_name": "com.example.simplleo_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "474920012184-23sbdkntfvkd1gib67qje9mqi8d5hqc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMClxKmnDJuXnGjBISjOxQEvUTSNWooe0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "474920012184-23sbdkntfvkd1gib67qje9mqi8d5hqc9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
